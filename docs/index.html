@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pop Memo Android 앱의 데이터 이용, 보관 및 삭제 안내">
+  <title>Pop Memo 개인정보처리방침</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #fbfcfc;
+      --text: #142321;
+      --muted: #495955;
+      --border: #c5d5d1;
+      --link: #085d53;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101a18;
+        --text: #ebf4f2;
+        --muted: #b2c4bf;
+        --border: #405851;
+        --link: #91ddcf;
+      }
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.75 system-ui, sans-serif;
+      overflow-wrap: break-word;
+    }
+
+    main {
+      margin-inline: auto;
+      max-width: 42rem;
+      padding: clamp(1.25rem, 5vw, 3rem);
+    }
+
+    header {
+      padding-block-end: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1,
+    h2 {
+      margin: 0;
+      line-height: 1.35;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 5vw, 2.5rem);
+    }
+
+    h2 {
+      margin-block-start: 1.75rem;
+      font-size: 1.25rem;
+    }
+
+    p {
+      margin-block: 0.5rem 0.75rem;
+    }
+
+    .metadata {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--link);
+      text-underline-offset: 0.18em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Pop Memo 개인정보처리방침</h1>
+      <p class="metadata">개발자 icurfer · 시행일 <time datetime="2026-12-20">2026년 12월 20일</time></p>
+      <p class="metadata">검토 기준 앱 버전 0.0.20</p>
+      <p>이 방침은 Pop Memo Android 앱에 적용됩니다. 앱은 계정 없이 사용할 수 있으며 광고와 이용 분석 도구를 사용하지 않습니다. 앱에 저장한 문서와 이용 설정은 기기 안에서 처리합니다.</p>
+    </header>
+
+    <section>
+      <h2>파일 가져오기와 기기 내 보관</h2>
+      <p>Android 파일 선택기에서 고른 CSV나 Excel(.xlsx) 파일을 읽습니다. Google 스프레드시트는 파일 제공자가 CSV 또는 XLSX 사본을 제공하면 가져올 수 있습니다. 해당 형식으로 직접 저장한 사본도 선택할 수 있습니다. Pop Memo에 Google 계정을 연결할 필요는 없으며, 클라우드 파일 접근은 선택한 파일 제공자의 설정과 정책을 따릅니다.</p>
+      <p>앱은 파일 이름과 선택한 열의 값을 앱 내부 저장소에 복사해 메모 열람과 알림에 사용합니다. 원본 파일은 읽기 전용으로 열고 셀에 있는 수식, 매크로, 외부 링크는 실행하지 않습니다. 읽던 위치, 읽기 모드와 표시 설정, 테마, 알림 일정과 진행 상태도 기기에 저장합니다.</p>
+    </section>
+
+    <section>
+      <h2>알림과 Android 권한</h2>
+      <p>Android의 알림 권한은 메모 알림을 표시하는 데 사용합니다. ‘정확한 알림’을 허용하면 기기에서 가능한 경우 지정된 시각에 알림을 예약합니다. 이 접근을 허용하지 않으면 알림이 늦어질 수 있습니다. 알림과 정확한 알림의 권한은 Android 설정에서 바꿀 수 있습니다. 기기가 다시 시작되면 저장한 일정을 복원합니다.</p>
+      <p>기본 알림에는 일반 안내 문구를 표시합니다. 앱의 알림 일정에서 메모 내용 표시를 켜면 제목과 본문의 일부가 알림에 표시될 수 있습니다. 잠금화면에서 보이는 내용은 Android의 알림 설정을 따릅니다.</p>
+    </section>
+
+    <section>
+      <h2>영어 단어 학습과 외부 사전</h2>
+      <p>영어 단어 학습 모드에서 사용자가 단어를 누르면, 선택한 단어 하나만 한국어 위키낱말사전의 HTTPS 주소에 넣어 기기의 기본 브라우저로 엽니다. 문서 이름과 전체 문장은 링크에 포함하지 않으며, 앱은 조회 기록이나 사전 내용을 저장하지 않습니다. 방문 기록은 브라우저 설정을 따르며 사전 페이지 접속에는 위키미디어의 개인정보처리방침이 적용됩니다.
+        <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">위키미디어 개인정보처리방침</a></p>
+    </section>
+
+    <section>
+      <h2>알림 진단 기록과 내보내기</h2>
+      <p>알림 동작을 확인할 수 있도록 앱 버전, Android API 수준, 알림 예약과 수신 시각, 예약 방식, 권한 상태, 알림 표시 요청과 열기 요청을 기기에 기록합니다. 진단 기록에는 문서 이름이나 내용, 파일 경로, 사전에서 조회한 단어가 포함되지 않습니다.</p>
+      <p>진단 기록의 보관 한도는 14일과 512 KiB입니다. 앱을 열거나 기록을 추가하거나 내보낼 때 한도를 넘은 오래된 기록을 정리합니다. 설정의 ‘진단 로그 저장’에서 사용자가 위치를 선택하면 텍스트 사본을 저장합니다. 앱에서 진단 기록을 자동으로 전송하지 않으며, 내보낸 사본의 공유와 삭제는 사용자가 직접 관리합니다.</p>
+    </section>
+
+    <section>
+      <h2>보관 기간과 삭제</h2>
+      <p>가져온 문서와 읽기·알림 진행 상태는 삭제할 때까지 앱에 보관합니다. ‘문서 삭제’로 해당 문서와 진행 상태를 지우고 알림 대상에서 제외할 수 있습니다. ‘설정 → 전체 데이터 삭제’는 가져온 문서, 진행 상태, 앱 내부 진단 기록을 삭제하고 알림 일정과 앱 설정을 초기화합니다. 앱을 제거하면 기기에 있는 앱 내부 데이터가 함께 삭제됩니다.</p>
+      <p>원본 문서, 내보낸 진단 파일, 브라우저 방문 기록은 각각 저장한 위치나 브라우저에서 관리할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>정책 페이지와 문의</h2>
+      <p>이 페이지는 GitHub Pages에서 제공합니다. GitHub는 서비스 보안을 위해 방문자의 IP 주소를 기록할 수 있습니다.
+        <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages 데이터 수집 안내</a></p>
+      <p>개인정보처리방침과 앱 데이터 처리에 관한 문의를 개발자 icurfer에게 남길 수 있습니다. 문의 내용은 공개되므로 문서 내용, 진단 파일, 개인 연락처를 올리지 마세요.
+        <a href="https://github.com/icurfer/ic-popmemo/issues">Pop Memo 개인정보 문의</a></p>
+    </section>
+  </main>
+</body>
+</html>
